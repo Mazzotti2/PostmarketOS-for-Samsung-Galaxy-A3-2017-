@@ -1,6 +1,6 @@
 # postmarketOS for Samsung Galaxy A3 (2017)
 Pre-build image of Samsung a3y17lte with xfce4.
-postmarketOS wiki for [smaung-a3y17lte](https://wiki.postmarketos.org/wiki/Samsung_Galaxy_A3_2017_(samsung-a3y17lte))
+postmarketOS wiki for [samung-a3y17lte](https://wiki.postmarketos.org/wiki/Samsung_Galaxy_A3_2017_(samsung-a3y17lte))
 
 ## Downloads
 You can find pre-built Recovery ZIP images in the **[Releases](https://github.com/Mazzotti2/PostmarketOS-for-Samsung-Galaxy-A3-2017/releases)** section.
